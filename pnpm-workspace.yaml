@@ -1,0 +1,6 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+allowBuilds:
+  bigint-buffer: set this to true or false
+  bufferutil: set this to true or false
+  dugite: set this to true or false
+  utf-8-validate: set this to true or false
